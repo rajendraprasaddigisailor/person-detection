@@ -1,0 +1,8 @@
+registered_faces/
+unknown_faces/
+snapshots/
+faces.pkl
+venv/
+__pycache__/
+*.pyc
+*.tmp

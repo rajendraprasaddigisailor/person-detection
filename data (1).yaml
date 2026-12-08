@@ -1,0 +1,13 @@
+names:
+- person
+nc: 1
+path: /content/person-1
+roboflow:
+  license: CC BY 4.0
+  project: person-uejaa-i1uy4
+  url: https://universe.roboflow.com/raju-krishnamoorthy/person-uejaa-i1uy4/dataset/1
+  version: 1
+  workspace: raju-krishnamoorthy
+test: test/images
+train: train/images
+val: valid/images
