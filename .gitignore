@@ -1,3 +1,5 @@
+.env
+.env.*
 registered_faces/
 unknown_faces/
 snapshots/
@@ -6,3 +8,4 @@ venv/
 __pycache__/
 *.pyc
 *.tmp
+/settings.json
